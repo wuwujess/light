@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>勇者任務｜被動語態 × 間接問句 Light</title>
+<style>
+:root{--ink:#26324a;--muted:#68758b;--bg:#f4f7fc;--blue:#4165b3;--pale:#eaf0ff;--line:#dce4f0;--green:#18794e;--gold:#f3bf50}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;line-height:1.6}
+header{background:linear-gradient(135deg,#283f7d,#6889d3);color:white;padding:23px 16px}header>div,main{max-width:760px;margin:auto}h1{margin:0;font-size:clamp(1.4rem,5vw,2rem)}header p{margin:5px 0 0;opacity:.95}
+main{padding:14px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:18px;margin-bottom:13px;box-shadow:0 4px 16px #243a6208}
+h2{font-size:1.2rem;margin:0 0 10px}h3{font-size:1.02rem;margin:15px 0 5px}.muted{color:var(--muted);font-size:.91rem}.formula{background:#f3f6fc;border-left:4px solid var(--blue);padding:10px 12px;border-radius:8px;margin:9px 0}
+button{font:inherit;font-weight:750;border:0;border-radius:12px;padding:11px 15px;cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.primary{background:var(--blue);color:white}.secondary{background:var(--pale);color:var(--blue)}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.tab{background:#e6ebf4;color:var(--ink)}.tab.active{background:var(--blue);color:white}
+input{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:11px;width:min(100%,300px)}
+.pills{display:flex;gap:7px;flex-wrap:wrap}.pill{background:#eef2f8;padding:5px 10px;border-radius:999px;font-size:.84rem}
+.progress{height:9px;border-radius:20px;background:#e8edf5;overflow:hidden;margin:12px 0}.bar{height:100%;background:var(--gold);width:0%;transition:width .25s}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:.9rem}.question{font-size:1.1rem;font-weight:800;margin:16px 0}.options{display:grid;gap:9px}.opt{background:#fafbfe;color:var(--ink);border:1px solid var(--line);text-align:left;font-weight:550}.opt.selected{background:var(--pale);border-color:var(--blue)}.opt.right{background:#e6f7ed;border-color:#62b98a}.opt.wrong{background:#fff0ee;border-color:#e39b94}.feedback{padding:12px;border-radius:12px;margin-top:12px;background:#f2f5fa}.feedback.good{background:#e6f7ed}.feedback.bad{background:#fff0ee}.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.hidden{display:none!important}
+.center{text-align:center}.bigemoji{font-size:3.4rem;line-height:1.3}.encourage{background:linear-gradient(135deg,#fff9e8,#fff);border-color:#f0dfa8}.stars{font-size:1.5rem;letter-spacing:5px}.reviewitem{padding:12px 0;border-bottom:1px solid var(--line)}.reviewitem:last-child{border-bottom:0}footer{text-align:center;color:var(--muted);font-size:.85rem;padding:6px 16px 28px}
+@media(max-width:520px){main{padding:10px}.card{padding:14px}.question{font-size:1.03rem}}
+</style>
+</head>
+<body>
+<header><div><h1>🌟 勇者任務：英文闖關</h1><p>被動語態 × 間接問句｜Light 輕量版</p></div></header>
+<main>
+<section class="card">
+  <label for="nickname"><b>勇者暱稱：</b></label><br><input id="nickname" maxlength="18" placeholder="輸入暱稱就可以出發！">
+  <p class="muted">不用一次做很多題！每完成一小段，就會收到一份鼓勵。答錯也沒關係，知道原因就是進步。</p>
+  <div class="pills"><span class="pill">📘 重點先複習</span><span class="pill">🎯 共 12 題</span><span class="pill">🏆 完成有專屬鼓勵</span></div>
+</section>
+<div class="tabs">
+<button class="tab active" data-page="learn">📘 重點學習</button><button class="tab" data-page="quiz">🎮 開始闖關</button><button class="tab" data-page="review">🔁 我的錯題</button>
+</div>
+<section id="learn" class="card">
+<h2>第一關：被動語態 Passive Voice</h2>
+<div class="formula"><b>主角是「接受動作的人或物」：</b><br>主詞 + be 動詞 + 過去分詞 (Vpp)</div>
+<p>先看時間，再決定 be 動詞；最後記得動詞要用 Vpp。</p>
+<div class="formula">現在：am / is / are + Vpp<br><span class="muted">The song is sung every day.</span></div>
+<div class="formula">過去：was / were + Vpp<br><span class="muted">He was hit by a taxi.</span></div>
+<div class="formula">未來：will be + Vpp<br><span class="muted">The house will be painted.</span></div>
+<div class="formula">should / must + be + Vpp<br><span class="muted">The medicine should be taken.</span></div>
+<h3>第二關：間接問句 Indirect Questions</h3>
+<div class="formula"><b>最重要：改成直述句語序！</b><br>疑問詞 + 主詞 + 動詞<br><span class="muted">Where does she live? → I know where she lives.</span></div>
+<ul>
+<li>問「是否」：用 <b>if / whether</b><br><span class="muted">I don’t know if he is busy.</span></li>
+<li>問「要做什麼／怎麼做」：疑問詞 + to V<br><span class="muted">what to do、how to get there</span></li>
+<li><b>if = 如果</b>的條件句，談未來時用現在式：<br><span class="muted">If it rains tomorrow, we will stay home.</span></li>
+</ul>
+<div class="formula"><b>考前口訣：</b><br>被動找 be + Vpp；間接問句不倒裝；if 先看是「是否」還是「如果」。</div>
+<button class="primary" onclick="go('quiz')">我準備好了，開始！ →</button>
+</section>
+<section id="quiz" class="card hidden">
+<h2>🎮 小小勇者挑戰</h2>
+<div class="pills"><span class="pill" id="player">勇者：新手</span><span class="pill" id="score">⭐ 0 分</span><span class="pill" id="section">第 1 小隊</span></div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<div class="qmeta"><span id="count">第 1 / 12 題</span><span id="correctCount">答對 0 題</span></div>
+<div id="question" class="question"></div><div id="options" class="options"></div>
+<div id="feedback" class="feedback hidden" aria-live="polite"></div>
+<div class="controls"><button id="next" class="primary" disabled>下一題 →</button><button id="restart" class="secondary">重新開始</button></div>
+</section>
+<section id="cheer" class="card encourage center hidden">
+<div class="bigemoji" id="cheerEmoji">🎉</div><div class="stars">⭐ ⭐ ⭐</div><h2 id="cheerTitle">任務完成！</h2><p id="cheerText">你完成了一段挑戰！</p><p class="muted" id="cheerDetail"></p>
+<button id="continue" class="primary">繼續下一段 →</button>
+</section>
+<section id="review" class="card hidden">
+<h2>🔁 我的錯題小筆記</h2><p class="muted" id="reviewIntro">做題時如果答錯，題目會放進這裡，幫你再複習一次。</p><div id="reviewList"></div>
+<button class="primary" onclick="go('quiz')">回到闖關</button>
+</section>
+<section id="finish" class="card encourage center hidden">
+<div class="bigemoji" id="finishEmoji">🏆</div><h2 id="finishTitle">你完成任務了！</h2><div class="stars">⭐ ⭐ ⭐</div><p id="finishText"></p><p id="finishDetail" class="muted"></p>
+<div class="formula"><b>請記得：</b><br>你不需要一次就全部答對。每一次願意思考、訂正和再試一次，都是進步。</div>
+<button class="primary" onclick="go('review')">看看我的錯題</button> <button class="secondary" onclick="restartAll()">再挑戰一次</button>
+</section>
+</main>
+<footer>小勇者提醒：一步一步來，你比剛開始時更懂一點了！</footer>
+<script>
+const qs=[
+{c:"被動",q:"The old song ______ by Meg every day.",o:["is singing","was sung","is sung","can sing"],a:2,e:"every day 表示習慣；歌曲是「被唱」，用 is + Vpp。"},
+{c:"間接問句",q:"Shelly wants to know ______ to buy for her mom.",o:["what","where","who","that"],a:0,e:"what to buy = 要買什麼；疑問詞 + to V。"},
+{c:"被動",q:"The medicine should ______ three times a day.",o:["taken","took","take","be taken"],a:3,e:"should + be + Vpp：should be taken。"},
+{c:"間接問句",q:"Does Alex know ______ to play the guitar?",o:["where","when","how","what"],a:2,e:"how to play = 如何演奏。"},
+{c:"被動",q:"The famous singer ______ to the concert yesterday.",o:["invited","was invited","has invited","is inviting"],a:1,e:"yesterday 是過去時間；歌手是「被邀請」，用 was invited。"},
+{c:"間接問句",q:"I have no idea ______ to do.",o:["what","how","when","where"],a:0,e:"what to do = 要做什麼。"},
+{c:"被動",q:"If you run a red light, you ______ a ticket.",o:["gave","given","will give","will be given"],a:3,e:"你會「被開罰單」：will be + Vpp。"},
+{c:"間接問句",q:"I’m not sure ______ I can finish my homework.",o:["where","who","what","whether"],a:3,e:"whether = 是否；I’m not sure whether... 表示不確定是否……。"},
+{c:"被動",q:"How many languages ______ in Taiwan?",o:["will speak","are spoken","spoke","have speaking"],a:1,e:"語言是「被使用／被說」，現在式被動 are spoken。"},
+{c:"間接問句",q:"Please tell me ______.",o:["where does she live","where she lives","where is she live","where did she live"],a:1,e:"間接問句用直述句語序：where + she + lives。"},
+{c:"被動",q:"A new road is going to ______ in town.",o:["build","building","be built","have built"],a:2,e:"is going to + be + Vpp：is going to be built。"},
+{c:"間接問句",q:"Do you know ______ the restroom is?",o:["that","where","whether","who"],a:1,e:"問地點用 where；間接問句語序是 where the restroom is。"}
+];
+let idx=0,score=0,answered=0,wrong=[],locked=false,segment=0;
+const segments=[5,9,12];
+function go(id){document.querySelectorAll("main>section[id]").forEach(s=>s.classList.toggle("hidden",s.id!==id));document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===id));if(id==="quiz")render();if(id==="review")renderReview()}
+document.querySelectorAll("[data-page]").forEach(b=>b.onclick=()=>go(b.dataset.page));
+function name(){return document.getElementById("nickname").value.trim()||"小勇者"}
+function render(){if(idx>=qs.length){finish();return}locked=false;let q=qs[idx];document.getElementById("player").textContent="勇者："+name();document.getElementById("score").textContent="⭐ "+score+" 分";document.getElementById("section").textContent=idx<5?"第一小隊":idx<9?"第二小隊":"最後衝刺";document.getElementById("bar").style.width=(idx/qs.length*100)+"%";document.getElementById("count").textContent=`第 ${idx+1} / ${qs.length} 題`;document.getElementById("correctCount").textContent=`答對 ${score} 題`;document.getElementById("question").textContent=q.q;document.getElementById("options").innerHTML="";q.o.forEach((o,j)=>{let b=document.createElement("button");b.className="opt";b.textContent=`(${String.fromCharCode(65+j)}) ${o}`;b.onclick=()=>choose(j);document.getElementById("options").appendChild(b)});document.getElementById("feedback").classList.add("hidden");document.getElementById("next").disabled=true;document.getElementById("next").textContent=idx===qs.length-1?"完成任務 →":"下一題 →"}
+function choose(j){if(locked)return;locked=true;let q=qs[idx],ok=j===q.a;answered++;if(ok)score++;else wrong.push({...q,chosen:j,num:idx+1});document.querySelectorAll(".opt").forEach((b,k)=>{b.disabled=true;if(k===q.a)b.classList.add("right");if(k===j&&!ok)b.classList.add("wrong")});let f=document.getElementById("feedback");f.classList.remove("hidden","good","bad");f.classList.add(ok?"good":"bad");f.innerHTML=`<b>${ok?"答對了！🌟":"沒關係，學會這題更重要！"}</b><br>正確答案：<b>${q.o[q.a]}</b><br>${q.e}`;document.getElementById("score").textContent="⭐ "+score+" 分";document.getElementById("correctCount").textContent=`答對 ${score} 題`;document.getElementById("next").disabled=false}
+document.getElementById("next").onclick=()=>{idx++;if(idx===5||idx===9||idx===12){showCheer(idx)}else render()};
+function showCheer(n){document.querySelectorAll("main>section[id]").forEach(s=>s.classList.add("hidden"));document.getElementById("cheer").classList.remove("hidden");document.querySelectorAll("[data-page]").forEach(b=>b.classList.remove("active"));let title,txt,detail,emoji,btn;if(n===5){title="第一小隊完成！";txt=`${name()}，你已經完成 5 題了！`;detail="你已經練習了被動語態和間接問句。休息一下，再繼續也很棒。";emoji="🌱";btn="前進第二小隊 →"}else if(n===9){title="越來越厲害了！";txt=`${name()}，你已經完成 9 題！`;detail="不管剛剛答對幾題，你都已經多練習了好幾次。最後 3 題，加油！";emoji="🚀";btn="挑戰最後 3 題 →"}else{finish();return}document.getElementById("cheerTitle").textContent=title;document.getElementById("cheerText").textContent=txt;document.getElementById("cheerDetail").textContent=detail;document.getElementById("cheerEmoji").textContent=emoji;document.getElementById("continue").textContent=btn}
+document.getElementById("continue").onclick=()=>{document.getElementById("cheer").classList.add("hidden");go("quiz")};
+function finish(){document.querySelectorAll("main>section[id]").forEach(s=>s.classList.add("hidden"));document.getElementById("finish").classList.remove("hidden");document.querySelectorAll("[data-page]").forEach(b=>b.classList.remove("active"));document.getElementById("bar").style.width="100%";let pct=Math.round(score/qs.length*100);document.getElementById("finishEmoji").textContent=pct>=80?"🏆":pct>=50?"🌈":"🌟";document.getElementById("finishTitle").textContent=pct>=80?"太棒了，任務達成！":pct>=50?"你完成挑戰了！":"勇敢完成就是勝利！";document.getElementById("finishText").textContent=`${name()}，你完成了全部 ${qs.length} 題！答對 ${score} 題，正確率 ${pct}%。`;document.getElementById("finishDetail").textContent=wrong.length?`還有 ${wrong.length} 題可以再看看。訂正不是失敗，而是讓下次更有把握。`:"這次沒有答錯題！記得再看一次重點，讓觀念更牢固。"}
+function renderReview(){let box=document.getElementById("reviewList");box.innerHTML="";document.getElementById("reviewIntro").textContent=wrong.length?`你有 ${wrong.length} 題可以再複習。慢慢看解析就好。`:"目前沒有錯題紀錄。若剛完成挑戰且全部答對，恭喜你！";wrong.forEach((q,i)=>{let d=document.createElement("div");d.className="reviewitem";d.innerHTML=`<b>${i+1}. ${q.q}</b><div class="muted">你的答案：${q.o[q.chosen]}｜正確答案：${q.o[q.a]}</div><p>${q.e}</p>`;box.appendChild(d)})}
+function restartAll(){idx=0;score=0;answered=0;wrong=[];go("quiz")}
+render();
+</script>
+</body></html>
